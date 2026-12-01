@@ -223,6 +223,11 @@ variable "protected_branches" {
   description = "The branch patterns protected by the branch ruleset"
   type        = list(string)
   default     = ["~DEFAULT_BRANCH"]
+
+  validation {
+    condition     = alltrue([for pattern in var.protected_branches : contains(["~DEFAULT_BRANCH", "~ALL"], pattern) || startswith(pattern, "refs/heads/")])
+    error_message = "Branch patterns must be ~DEFAULT_BRANCH, ~ALL or start with refs/heads/, e.g. refs/heads/stable/**."
+  }
 }
 
 variable "required_approving_review_count" {
