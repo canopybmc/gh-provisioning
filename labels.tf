@@ -104,6 +104,15 @@ locals {
       description = "Affects the ASUS Kommando IPMI card"
     }
 
+    "target/aspeed/all" = {
+      color       = "c5def5"
+      description = "Affects every ASPEED platform"
+    }
+    "target/ast2700-a1-dcscm" = {
+      color       = "c5def5"
+      description = "Affects the ASPEED AST2700 A1 DC-SCM reference card"
+    }
+
     "target/qemu" = {
       color       = "c5def5"
       description = "Affects the QEMU target"
@@ -129,6 +138,14 @@ locals {
       color       = "5319e7"
       description = "Root cause or fix belongs to Yocto or OpenEmbedded"
     }
+    "upstream/aspeed-sdk" = {
+      color       = "5319e7"
+      description = "Root cause or fix belongs to the ASPEED SDK"
+    }
+    "upstream/zephyr" = {
+      color       = "5319e7"
+      description = "Root cause or fix belongs to Zephyr or meta-zephyr"
+    }
     "upstream/submitted" = {
       color       = "5319e7"
       description = "A change has been sent upstream and is waiting for review"
@@ -149,6 +166,14 @@ locals {
     "needs-hardware" = {
       color       = "fbca04"
       description = "Blocked on access to physical hardware to reproduce or verify"
+    }
+    "logid-provided" = {
+      color       = "c2e0c6"
+      description = "A canopy-diag Log ID was provided"
+    }
+    "found-by/firmwareci" = {
+      color       = "c2e0c6"
+      description = "Found by a FirmwareCI test run"
     }
 
     "topic/build" = {
@@ -191,7 +216,79 @@ locals {
       color       = "1d76db"
       description = "CI, test infrastructure and release automation"
     }
+    "topic/ci/firmwareci" = {
+      color       = "1d76db"
+      description = "FirmwareCI workflows, test suites and DUT configurations"
+    }
+    "topic/release" = {
+      color       = "1d76db"
+      description = "Release process, release notes, versioning and release channels"
+    }
+    "topic/firmware-update" = {
+      color       = "1d76db"
+      description = "BMC and host firmware updates and the software manager"
+    }
+    "topic/secure-boot" = {
+      color       = "1d76db"
+      description = "Secure boot, image signing, keys, OTP and transfer of ownership"
+    }
+    "topic/flash" = {
+      color       = "1d76db"
+      description = "Flash layout, partitions, rofs/rwfs and the U-Boot environment"
+    }
+    "topic/console" = {
+      color       = "1d76db"
+      description = "Serial console, Serial over LAN, virtual UART and obmc-console"
+    }
+    "topic/kvm" = {
+      color       = "1d76db"
+      description = "KVM, virtual media and the USB gadget"
+    }
+    "topic/bios" = {
+      color       = "1d76db"
+      description = "Host BIOS configuration, boot order and NVRAM"
+    }
+    "topic/inventory" = {
+      color       = "1d76db"
+      description = "Inventory, FRU, VPD and SMBIOS"
+    }
+    "topic/storage" = {
+      color       = "1d76db"
+      description = "NVMe drives, UBM backplanes and storage inventory"
+    }
+    "topic/logging" = {
+      color       = "1d76db"
+      description = "Event logs, SEL, dumps, health monitoring and canopy-diag"
+    }
+    "topic/user-management" = {
+      color       = "1d76db"
+      description = "User accounts, privileges and authentication"
+    }
+    "topic/leds" = {
+      color       = "1d76db"
+      description = "LEDs, LED groups and front panel buttons"
+    }
+    "topic/performance" = {
+      color       = "1d76db"
+      description = "Boot time, memory and CPU usage"
+    }
+    "topic/hpe/chif" = {
+      color       = "1d76db"
+      description = "HPE CHIF service, EV storage and PlatDef"
+    }
 
+    "type/investigation" = {
+      color       = "d4c5f9"
+      description = "Research or evaluation before deciding on an implementation"
+    }
+    "type/maintenance" = {
+      color       = "bfdadc"
+      description = "Refactoring, clean-up and patch maintenance without functional change"
+    }
+    "type/tracking" = {
+      color       = "3e4b9e"
+      description = "Tracks a larger effort split into sub-issues"
+    }
     "type/regression" = {
       color       = "d93f0b"
       description = "Worked in an earlier release and broke since"
