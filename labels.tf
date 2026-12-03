@@ -112,6 +112,10 @@ locals {
       color       = "c5def5"
       description = "Affects the ASPEED AST2700 A1 DC-SCM reference card"
     }
+    "target/ast2700-dcscm" = {
+      color       = "c5def5"
+      description = "Affects the ASPEED AST2700 A2 DC-SCM reference card"
+    }
 
     "target/qemu" = {
       color       = "c5def5"
